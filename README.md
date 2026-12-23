@@ -1,6 +1,6 @@
-# ⚡ Padrão de Resiliência "Circuit Breaker" — Laboratório Interativo
+# ⚡Circuit Breaker — Laboratório Interativo
 
-Simulador visual e interativo criado para demonstrar, na prática, como o Padrão de Resiliência **Circuit Breaker** protege sistemas distribuídos contra falhas em cascata.
+Simulador visual e interativo criado para demonstrar, na prática, como o **Padrão de Resiliência Circuit Breaker** protege sistemas distribuídos contra falhas em cascata.
 
 🔗 **[Acessar o Laboratório Interativo (Demo ao vivo)](https://oseas-prates.github.io/circuit-breaker-interativo/)**
 
